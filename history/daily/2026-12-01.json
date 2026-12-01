@@ -1,0 +1,435 @@
+{
+  "schema_version": 1,
+  "kind": "daily",
+  "timezone": "Europe/Moscow",
+  "captured_at": "2026-12-01T09:38:40.111837+00:00",
+  "started_at": "2026-12-01T09:38:38.779634+00:00",
+  "boundary_date": "2026-12-01",
+  "source": "exercise_hiscores",
+  "players": [
+    {
+      "username": "seregqa",
+      "canonical_username": "seregqa",
+      "status": "ok",
+      "values": {
+        "highKnees": 14,
+        "highPlank": 385,
+        "jumpingJacks": 3231,
+        "labShadowBoxing": 186,
+        "legLifts": 3644,
+        "lunges": 1991,
+        "pushUps": 3384,
+        "sitUps": 255,
+        "squats": 3301,
+        "tutorial": 2
+      },
+      "profile": {
+        "id": "8723d63b-f0db-4fe2-9871-dce66eea4d65",
+        "username": "seregqa",
+        "total_level": 493,
+        "combat_level": 50,
+        "coins": 17500,
+        "skills_xp": {
+          "magic": 15376,
+          "melee": 78391,
+          "mining": 237460,
+          "ranged": 136561,
+          "slayer": 68467,
+          "defense": 88119,
+          "imbuing": 7342,
+          "crafting": 104175,
+          "smithing": 301895,
+          "fletching": 173095,
+          "hitpoints": 109418,
+          "woodcutting": 128720
+        }
+      },
+      "captured_at": "2026-12-01T09:38:39.203054+00:00"
+    },
+    {
+      "username": "Alexdander",
+      "canonical_username": "Alexdander",
+      "status": "ok",
+      "values": {
+        "highKnees": 54,
+        "highPlank": 113,
+        "jumpingJacks": 3400,
+        "legLifts": 863,
+        "lunges": 2161,
+        "pushUps": 3212,
+        "sitUps": 1166,
+        "squats": 3753,
+        "tutorial": 2
+      },
+      "profile": {
+        "id": "1160b207-8005-413a-81cc-6fa314d54314",
+        "username": "Alexdander",
+        "total_level": 474,
+        "combat_level": 45,
+        "coins": 6144,
+        "skills_xp": {
+          "magic": 71624,
+          "melee": 66084,
+          "mining": 88785,
+          "ranged": 69958,
+          "slayer": 53123,
+          "defense": 72480,
+          "imbuing": 26492,
+          "crafting": 81960,
+          "smithing": 164900,
+          "fletching": 146690,
+          "hitpoints": 96657,
+          "woodcutting": 74480
+        }
+      },
+      "captured_at": "2026-12-01T09:38:39.197458+00:00"
+    },
+    {
+      "username": "ARRRTTT",
+      "canonical_username": "ARRRTTT",
+      "status": "ok",
+      "values": {
+        "highPlank": 434,
+        "jumpingJacks": 3893,
+        "labShadowBoxing": 178,
+        "legLifts": 59,
+        "lunges": 1832,
+        "pushUps": 5405,
+        "sitUps": 2660,
+        "squats": 3645,
+        "tutorial": 2
+      },
+      "profile": {
+        "id": "5e224644-7ced-44d2-bb67-cf345b038097",
+        "username": "ARRRTTT",
+        "total_level": 455,
+        "combat_level": 56,
+        "coins": 51210,
+        "skills_xp": {
+          "magic": 2684,
+          "melee": 192705,
+          "mining": 412210,
+          "ranged": 22045,
+          "slayer": 75710,
+          "defense": 195200,
+          "imbuing": 1879,
+          "crafting": 61265,
+          "smithing": 327245,
+          "fletching": 38805,
+          "hitpoints": 140597,
+          "woodcutting": 84190
+        }
+      },
+      "captured_at": "2026-12-01T09:38:39.248767+00:00"
+    },
+    {
+      "username": "Mishqa",
+      "canonical_username": "Mishqa",
+      "status": "ok",
+      "values": {
+        "highPlank": 853,
+        "jumpingJacks": 1894,
+        "labShadowBoxing": 83,
+        "legLifts": 14,
+        "lunges": 1400,
+        "pushUps": 1560,
+        "sitUps": 997,
+        "squats": 2232,
+        "tutorial": 2
+      },
+      "profile": {
+        "id": "36091cd7-310f-43f6-b90a-d1c7de7ec603",
+        "username": "Mishqa",
+        "total_level": 406,
+        "combat_level": 40,
+        "coins": 14494,
+        "skills_xp": {
+          "magic": 360,
+          "melee": 69845,
+          "mining": 439120,
+          "ranged": 35576,
+          "slayer": 19163,
+          "defense": 29528,
+          "imbuing": 622,
+          "crafting": 111540,
+          "smithing": 204685,
+          "fletching": 86965,
+          "hitpoints": 47935,
+          "woodcutting": 143720
+        }
+      },
+      "captured_at": "2026-12-01T09:38:39.507287+00:00"
+    },
+    {
+      "username": "Sasaii",
+      "canonical_username": "Sasaii",
+      "status": "ok",
+      "values": {
+        "highKnees": 91,
+        "highPlank": 477,
+        "jumpingJacks": 741,
+        "kneePushUps": 69,
+        "labShadowBoxing": 93,
+        "legLifts": 114,
+        "lunges": 483,
+        "pushUps": 808,
+        "sitUps": 1060,
+        "squats": 1628,
+        "tutorial": 2
+      },
+      "profile": {
+        "id": "b0c5c63e-046d-4a7c-b4b0-d93dde4440d0",
+        "username": "Sasaii",
+        "total_level": 318,
+        "combat_level": 31,
+        "coins": 2762,
+        "skills_xp": {
+          "magic": 3870,
+          "melee": 15218,
+          "mining": 84090,
+          "ranged": 21088,
+          "slayer": 9550,
+          "defense": 28610,
+          "imbuing": 3448,
+          "crafting": 13650,
+          "smithing": 60405,
+          "fletching": 45065,
+          "hitpoints": 25492,
+          "woodcutting": 39510
+        }
+      },
+      "captured_at": "2026-12-01T09:38:39.435653+00:00"
+    },
+    {
+      "username": "elejke",
+      "canonical_username": "elejke",
+      "status": "ok",
+      "values": {
+        "highKnees": 45,
+        "highPlank": 173,
+        "jumpingJacks": 441,
+        "lunges": 618,
+        "pushUps": 1039,
+        "sitUps": 837,
+        "squats": 1393
+      },
+      "profile": {
+        "id": "a83644b3-881d-4416-a6bb-9470e39a2d3a",
+        "username": "elejke",
+        "total_level": 342,
+        "combat_level": 36,
+        "coins": 4881,
+        "skills_xp": {
+          "magic": 512,
+          "melee": 40078,
+          "mining": 203045,
+          "ranged": 1428,
+          "slayer": 12406,
+          "defense": 36222,
+          "imbuing": 1197,
+          "crafting": 87215,
+          "smithing": 89580,
+          "fletching": 23130,
+          "hitpoints": 28663,
+          "woodcutting": 167190
+        }
+      },
+      "captured_at": "2026-12-01T09:38:39.533427+00:00"
+    },
+    {
+      "username": "Relca",
+      "canonical_username": "Relca",
+      "status": "ok",
+      "values": {
+        "highKnees": 93,
+        "highPlank": 1414,
+        "jumpingJacks": 1041,
+        "kneePushUps": 61,
+        "legLifts": 394,
+        "lunges": 990,
+        "pushUps": 727,
+        "sitUps": 503,
+        "squats": 1994,
+        "tutorial": 2
+      },
+      "profile": {
+        "id": "4a686c32-0b5b-4ae0-9d62-6989889e641f",
+        "username": "Relca",
+        "total_level": 368,
+        "combat_level": 32,
+        "coins": 5497,
+        "skills_xp": {
+          "magic": 2960,
+          "melee": 23297,
+          "mining": 270175,
+          "ranged": 12781,
+          "slayer": 10547,
+          "defense": 34898,
+          "imbuing": 5383,
+          "crafting": 61055,
+          "smithing": 130235,
+          "fletching": 41145,
+          "hitpoints": 27430,
+          "woodcutting": 129110
+        }
+      },
+      "captured_at": "2026-12-01T09:38:39.672276+00:00"
+    },
+    {
+      "username": "D1VAn",
+      "canonical_username": "D1VAn",
+      "status": "ok",
+      "values": {
+        "highPlank": 84,
+        "jumpingJacks": 313,
+        "kneePushUps": 77,
+        "legLifts": 579,
+        "lunges": 81,
+        "pushUps": 850,
+        "sitUps": 636,
+        "squats": 819
+      },
+      "profile": {
+        "id": "5a985d52-ea39-4627-ab25-f31560212ab5",
+        "username": "D1VAn",
+        "total_level": 305,
+        "combat_level": 30,
+        "coins": 4688,
+        "skills_xp": {
+          "magic": 0,
+          "melee": 29170,
+          "mining": 199380,
+          "ranged": 17238,
+          "slayer": 1744,
+          "defense": 9128,
+          "imbuing": 0,
+          "crafting": 62895,
+          "smithing": 69535,
+          "fletching": 32705,
+          "hitpoints": 20867,
+          "woodcutting": 69535
+        }
+      },
+      "captured_at": "2026-12-01T09:38:39.711737+00:00"
+    },
+    {
+      "username": "onepunch",
+      "canonical_username": "onepunch",
+      "status": "missing",
+      "values": {},
+      "profile": null,
+      "captured_at": "2026-12-01T09:38:39.793000+00:00"
+    },
+    {
+      "username": "HawkHunter9892",
+      "canonical_username": "HawkHunter9892",
+      "status": "missing",
+      "values": {},
+      "profile": null,
+      "captured_at": "2026-12-01T09:38:39.903859+00:00"
+    },
+    {
+      "username": "keanuwind",
+      "canonical_username": "keanuwind",
+      "status": "ok",
+      "values": {
+        "jumpingJacks": 34,
+        "legLifts": 5,
+        "pushUps": 15,
+        "sitUps": 24,
+        "squats": 188,
+        "tutorial": 2
+      },
+      "profile": {
+        "id": "8d2e2893-508f-4a50-bdf4-21a482123ec1",
+        "username": "keanuwind",
+        "total_level": 218,
+        "combat_level": 9,
+        "coins": 8,
+        "skills_xp": {
+          "magic": 0,
+          "melee": 1692,
+          "mining": 227760,
+          "ranged": 0,
+          "slayer": 0,
+          "defense": 608,
+          "imbuing": 0,
+          "crafting": 4805,
+          "smithing": 66735,
+          "fletching": 48890,
+          "hitpoints": 2901,
+          "woodcutting": 211640
+        }
+      },
+      "captured_at": "2026-12-01T09:38:39.923712+00:00"
+    },
+    {
+      "username": "millennial falcon",
+      "canonical_username": "millennial falcon",
+      "status": "ok",
+      "values": {
+        "highPlank": 22,
+        "jumpingJacks": 76,
+        "lunges": 24,
+        "pushUps": 20,
+        "sitUps": 61,
+        "squats": 111,
+        "tutorial": 2
+      },
+      "profile": {
+        "id": "9634f556-24b9-4d5e-b1a3-733c7b23f792",
+        "username": "millennial falcon",
+        "total_level": 109,
+        "combat_level": 9,
+        "coins": 12,
+        "skills_xp": {
+          "magic": 0,
+          "melee": 1154,
+          "mining": 13495,
+          "ranged": 43,
+          "slayer": 0,
+          "defense": 1219,
+          "imbuing": 413,
+          "crafting": 2415,
+          "smithing": 3780,
+          "fletching": 2330,
+          "hitpoints": 2915,
+          "woodcutting": 12115
+        }
+      },
+      "captured_at": "2026-12-01T09:38:40.010558+00:00"
+    },
+    {
+      "username": "dimqa",
+      "canonical_username": "dimqa",
+      "status": "ok",
+      "values": {
+        "tutorial": 1
+      },
+      "profile": {
+        "id": "65a64c63-f9a1-4f41-994c-788ac1b40c87",
+        "username": "dimqa",
+        "total_level": 21,
+        "combat_level": 3,
+        "coins": 0,
+        "skills_xp": {
+          "magic": 0,
+          "melee": 80,
+          "mining": 0,
+          "ranged": 0,
+          "slayer": 0,
+          "defense": 0,
+          "imbuing": 0,
+          "crafting": 0,
+          "smithing": 0,
+          "fletching": 0,
+          "hitpoints": 2094,
+          "woodcutting": 0
+        }
+      },
+      "captured_at": "2026-12-01T09:38:40.111454+00:00"
+    }
+  ],
+  "late_capture": true,
+  "capture_delay_seconds": 45520
+}
