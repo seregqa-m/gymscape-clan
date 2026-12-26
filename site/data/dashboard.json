@@ -2,9 +2,9 @@
   "schema_version": 1,
   "timezone": "Europe/Moscow",
   "schedule": "00:00 МСК",
-  "generated_at": "2026-12-25T00:56:00.460638+00:00",
+  "generated_at": "2026-12-26T00:42:49.796246+00:00",
   "baseline_at": "2026-11-20T09:59:57.341199+00:00",
-  "latest_at": "2026-12-25T00:56:00.460638+00:00",
+  "latest_at": "2026-12-26T00:42:49.796246+00:00",
   "exercises": [
     {
       "id": "jumpingJacks",
@@ -219,25 +219,25 @@
       "status": "ok",
       "profile": {
         "username": "seregqa",
-        "total_level": 586,
-        "combat_level": 58,
-        "coins": 154457,
+        "total_level": 594,
+        "combat_level": 59,
+        "coins": 158135,
         "skills_xp": {
-          "magic": 59497,
-          "melee": 95232,
-          "mining": 444485,
-          "ranged": 236782,
-          "slayer": 112766,
-          "defense": 170054,
+          "magic": 66939,
+          "melee": 100398,
+          "mining": 461200,
+          "ranged": 250370,
+          "slayer": 125702,
+          "defense": 192968,
           "imbuing": 49114,
-          "crafting": 211723,
-          "smithing": 546742,
-          "fletching": 345260,
-          "hitpoints": 189388,
+          "crafting": 211988,
+          "smithing": 576987,
+          "fletching": 364355,
+          "hitpoints": 205798,
           "woodcutting": 213200
         }
       },
-      "captured_at": "2026-12-25T00:55:58.581479+00:00"
+      "captured_at": "2026-12-26T00:42:49.000325+00:00"
     },
     {
       "username": "Alexdander",
@@ -246,11 +246,11 @@
       "status": "ok",
       "profile": {
         "username": "Alexdander",
-        "total_level": 498,
-        "combat_level": 45,
+        "total_level": 502,
+        "combat_level": 46,
         "coins": 11124,
         "skills_xp": {
-          "magic": 77430,
+          "magic": 80214,
           "melee": 69700,
           "mining": 132135,
           "ranged": 72122,
@@ -258,13 +258,13 @@
           "defense": 78572,
           "imbuing": 43303,
           "crafting": 102085,
-          "smithing": 206355,
-          "fletching": 208630,
-          "hitpoints": 102263,
-          "woodcutting": 121470
+          "smithing": 206615,
+          "fletching": 216330,
+          "hitpoints": 103191,
+          "woodcutting": 127850
         }
       },
-      "captured_at": "2026-12-25T00:55:58.572575+00:00"
+      "captured_at": "2026-12-26T00:42:49.001960+00:00"
     },
     {
       "username": "ARRRTTT",
@@ -279,7 +279,7 @@
         "skills_xp": {
           "magic": 84802,
           "melee": 213165,
-          "mining": 715880,
+          "mining": 730730,
           "ranged": 86814,
           "slayer": 121289,
           "defense": 235219,
@@ -291,7 +291,7 @@
           "woodcutting": 465630
         }
       },
-      "captured_at": "2026-12-25T00:55:58.575025+00:00"
+      "captured_at": "2026-12-26T00:42:49.001702+00:00"
     },
     {
       "username": "Mishqa",
@@ -318,7 +318,7 @@
           "woodcutting": 143720
         }
       },
-      "captured_at": "2026-12-25T00:55:58.974511+00:00"
+      "captured_at": "2026-12-26T00:42:49.226892+00:00"
     },
     {
       "username": "Sasaii",
@@ -345,7 +345,7 @@
           "woodcutting": 70230
         }
       },
-      "captured_at": "2026-12-25T00:55:58.985374+00:00"
+      "captured_at": "2026-12-26T00:42:49.192084+00:00"
     },
     {
       "username": "elejke",
@@ -372,7 +372,7 @@
           "woodcutting": 167190
         }
       },
-      "captured_at": "2026-12-25T00:55:59.007555+00:00"
+      "captured_at": "2026-12-26T00:42:49.216654+00:00"
     },
     {
       "username": "Relca",
@@ -399,7 +399,7 @@
           "woodcutting": 182930
         }
       },
-      "captured_at": "2026-12-25T00:55:59.761596+00:00"
+      "captured_at": "2026-12-26T00:42:49.357891+00:00"
     },
     {
       "username": "D1VAn",
@@ -426,7 +426,7 @@
           "woodcutting": 69535
         }
       },
-      "captured_at": "2026-12-25T00:55:59.519058+00:00"
+      "captured_at": "2026-12-26T00:42:49.412919+00:00"
     },
     {
       "username": "onepunch",
@@ -434,7 +434,7 @@
       "id": null,
       "status": "missing",
       "profile": null,
-      "captured_at": "2026-12-25T00:55:59.632526+00:00"
+      "captured_at": "2026-12-26T00:42:49.409253+00:00"
     },
     {
       "username": "HawkHunter9892",
@@ -442,7 +442,7 @@
       "id": null,
       "status": "missing",
       "profile": null,
-      "captured_at": "2026-12-25T00:55:59.978772+00:00"
+      "captured_at": "2026-12-26T00:42:49.590906+00:00"
     },
     {
       "username": "keanuwind",
@@ -469,7 +469,7 @@
           "woodcutting": 308440
         }
       },
-      "captured_at": "2026-12-25T00:56:00.213443+00:00"
+      "captured_at": "2026-12-26T00:42:49.600673+00:00"
     },
     {
       "username": "millennial falcon",
@@ -496,7 +496,7 @@
           "woodcutting": 12115
         }
       },
-      "captured_at": "2026-12-25T00:56:00.190362+00:00"
+      "captured_at": "2026-12-26T00:42:49.602378+00:00"
     },
     {
       "username": "dimqa",
@@ -523,7 +523,7 @@
           "woodcutting": 0
         }
       },
-      "captured_at": "2026-12-25T00:56:00.460638+00:00"
+      "captured_at": "2026-12-26T00:42:49.796246+00:00"
     }
   ],
   "periods": [
@@ -758,7 +758,7 @@
       "label": "Текущий тотал",
       "available": true,
       "from": null,
-      "to": "2026-12-25T00:56:00.460638+00:00",
+      "to": "2026-12-26T00:42:49.796246+00:00",
       "partial": false,
       "description": "Последний доступный снимок каждого участника, включая снимки при добавлении.",
       "rows": [
@@ -768,19 +768,19 @@
           "values": {
             "highKnees": 14,
             "highPlank": 385,
-            "jumpingJacks": 4194,
+            "jumpingJacks": 4624,
             "labShadowBoxing": 186,
-            "legLifts": 5783,
-            "lunges": 2996,
-            "pushUps": 5302,
+            "legLifts": 6157,
+            "lunges": 3098,
+            "pushUps": 5557,
             "sitUps": 255,
-            "squats": 4666,
+            "squats": 4893,
             "tutorial": 2
           },
           "anomalies": [],
           "from": null,
-          "to": "2026-12-25T00:55:58.581479+00:00",
-          "captured_at": "2026-12-25T00:55:58.581479+00:00"
+          "to": "2026-12-26T00:42:49.000325+00:00",
+          "captured_at": "2026-12-26T00:42:49.000325+00:00"
         },
         {
           "username": "Alexdander",
@@ -791,15 +791,15 @@
             "jumpingJacks": 3481,
             "legLifts": 944,
             "lunges": 2259,
-            "pushUps": 3303,
+            "pushUps": 3354,
             "sitUps": 1166,
             "squats": 4020,
             "tutorial": 2
           },
           "anomalies": [],
           "from": null,
-          "to": "2026-12-25T00:55:58.572575+00:00",
-          "captured_at": "2026-12-25T00:55:58.572575+00:00"
+          "to": "2026-12-26T00:42:49.001960+00:00",
+          "captured_at": "2026-12-26T00:42:49.001960+00:00"
         },
         {
           "username": "ARRRTTT",
@@ -817,8 +817,8 @@
           },
           "anomalies": [],
           "from": null,
-          "to": "2026-12-25T00:55:58.575025+00:00",
-          "captured_at": "2026-12-25T00:55:58.575025+00:00"
+          "to": "2026-12-26T00:42:49.001702+00:00",
+          "captured_at": "2026-12-26T00:42:49.001702+00:00"
         },
         {
           "username": "Mishqa",
@@ -836,8 +836,8 @@
           },
           "anomalies": [],
           "from": null,
-          "to": "2026-12-25T00:55:58.974511+00:00",
-          "captured_at": "2026-12-25T00:55:58.974511+00:00"
+          "to": "2026-12-26T00:42:49.226892+00:00",
+          "captured_at": "2026-12-26T00:42:49.226892+00:00"
         },
         {
           "username": "Sasaii",
@@ -857,8 +857,8 @@
           },
           "anomalies": [],
           "from": null,
-          "to": "2026-12-25T00:55:58.985374+00:00",
-          "captured_at": "2026-12-25T00:55:58.985374+00:00"
+          "to": "2026-12-26T00:42:49.192084+00:00",
+          "captured_at": "2026-12-26T00:42:49.192084+00:00"
         },
         {
           "username": "elejke",
@@ -874,8 +874,8 @@
           },
           "anomalies": [],
           "from": null,
-          "to": "2026-12-25T00:55:59.007555+00:00",
-          "captured_at": "2026-12-25T00:55:59.007555+00:00"
+          "to": "2026-12-26T00:42:49.216654+00:00",
+          "captured_at": "2026-12-26T00:42:49.216654+00:00"
         },
         {
           "username": "Relca",
@@ -894,8 +894,8 @@
           },
           "anomalies": [],
           "from": null,
-          "to": "2026-12-25T00:55:59.761596+00:00",
-          "captured_at": "2026-12-25T00:55:59.761596+00:00"
+          "to": "2026-12-26T00:42:49.357891+00:00",
+          "captured_at": "2026-12-26T00:42:49.357891+00:00"
         },
         {
           "username": "D1VAn",
@@ -912,8 +912,8 @@
           },
           "anomalies": [],
           "from": null,
-          "to": "2026-12-25T00:55:59.519058+00:00",
-          "captured_at": "2026-12-25T00:55:59.519058+00:00"
+          "to": "2026-12-26T00:42:49.412919+00:00",
+          "captured_at": "2026-12-26T00:42:49.412919+00:00"
         },
         {
           "username": "onepunch",
@@ -921,8 +921,8 @@
           "values": {},
           "anomalies": [],
           "from": null,
-          "to": "2026-12-25T00:55:59.632526+00:00",
-          "captured_at": "2026-12-25T00:55:59.632526+00:00"
+          "to": "2026-12-26T00:42:49.409253+00:00",
+          "captured_at": "2026-12-26T00:42:49.409253+00:00"
         },
         {
           "username": "HawkHunter9892",
@@ -930,8 +930,8 @@
           "values": {},
           "anomalies": [],
           "from": null,
-          "to": "2026-12-25T00:55:59.978772+00:00",
-          "captured_at": "2026-12-25T00:55:59.978772+00:00"
+          "to": "2026-12-26T00:42:49.590906+00:00",
+          "captured_at": "2026-12-26T00:42:49.590906+00:00"
         },
         {
           "username": "keanuwind",
@@ -947,8 +947,8 @@
           },
           "anomalies": [],
           "from": null,
-          "to": "2026-12-25T00:56:00.213443+00:00",
-          "captured_at": "2026-12-25T00:56:00.213443+00:00"
+          "to": "2026-12-26T00:42:49.600673+00:00",
+          "captured_at": "2026-12-26T00:42:49.600673+00:00"
         },
         {
           "username": "millennial falcon",
@@ -964,8 +964,8 @@
           },
           "anomalies": [],
           "from": null,
-          "to": "2026-12-25T00:56:00.190362+00:00",
-          "captured_at": "2026-12-25T00:56:00.190362+00:00"
+          "to": "2026-12-26T00:42:49.602378+00:00",
+          "captured_at": "2026-12-26T00:42:49.602378+00:00"
         },
         {
           "username": "dimqa",
@@ -975,8 +975,8 @@
           },
           "anomalies": [],
           "from": null,
-          "to": "2026-12-25T00:56:00.460638+00:00",
-          "captured_at": "2026-12-25T00:56:00.460638+00:00"
+          "to": "2026-12-26T00:42:49.796246+00:00",
+          "captured_at": "2026-12-26T00:42:49.796246+00:00"
         }
       ]
     },
@@ -984,35 +984,35 @@
       "id": "day",
       "label": "Последний интервал",
       "available": true,
-      "from": "2026-12-24T00:58:35.593062+00:00",
-      "to": "2026-12-25T00:56:00.460859+00:00",
+      "from": "2026-12-25T00:56:00.460859+00:00",
+      "to": "2026-12-26T00:42:49.796748+00:00",
       "partial": false,
       "description": "Разница между ежедневными снимками. Время границ может немного сдвигаться.",
       "rows": [
         {
           "username": "seregqa",
-          "from": "2026-12-24T00:58:33.688937+00:00",
-          "to": "2026-12-25T00:55:58.581479+00:00",
+          "from": "2026-12-25T00:55:58.581479+00:00",
+          "to": "2026-12-26T00:42:49.000325+00:00",
           "partial": false,
           "status": "ok",
           "values": {
             "highKnees": 0,
             "highPlank": 0,
-            "jumpingJacks": 171,
+            "jumpingJacks": 430,
             "labShadowBoxing": 0,
-            "legLifts": 355,
-            "lunges": 106,
-            "pushUps": 186,
+            "legLifts": 374,
+            "lunges": 102,
+            "pushUps": 255,
             "sitUps": 0,
-            "squats": 164,
+            "squats": 227,
             "tutorial": 0
           },
           "anomalies": []
         },
         {
           "username": "Alexdander",
-          "from": "2026-12-24T00:58:33.703494+00:00",
-          "to": "2026-12-25T00:55:58.572575+00:00",
+          "from": "2026-12-25T00:55:58.572575+00:00",
+          "to": "2026-12-26T00:42:49.001960+00:00",
           "partial": false,
           "status": "ok",
           "values": {
@@ -1021,7 +1021,7 @@
             "jumpingJacks": 0,
             "legLifts": 0,
             "lunges": 0,
-            "pushUps": 0,
+            "pushUps": 51,
             "sitUps": 0,
             "squats": 0,
             "tutorial": 0
@@ -1030,8 +1030,8 @@
         },
         {
           "username": "ARRRTTT",
-          "from": "2026-12-24T00:58:33.688654+00:00",
-          "to": "2026-12-25T00:55:58.575025+00:00",
+          "from": "2026-12-25T00:55:58.575025+00:00",
+          "to": "2026-12-26T00:42:49.001702+00:00",
           "partial": false,
           "status": "ok",
           "values": {
@@ -1049,8 +1049,8 @@
         },
         {
           "username": "Mishqa",
-          "from": "2026-12-24T00:58:34.293375+00:00",
-          "to": "2026-12-25T00:55:58.974511+00:00",
+          "from": "2026-12-25T00:55:58.974511+00:00",
+          "to": "2026-12-26T00:42:49.226892+00:00",
           "partial": false,
           "status": "ok",
           "values": {
@@ -1068,8 +1068,8 @@
         },
         {
           "username": "Sasaii",
-          "from": "2026-12-24T00:58:34.298747+00:00",
-          "to": "2026-12-25T00:55:58.985374+00:00",
+          "from": "2026-12-25T00:55:58.985374+00:00",
+          "to": "2026-12-26T00:42:49.192084+00:00",
           "partial": false,
           "status": "ok",
           "values": {
@@ -1089,8 +1089,8 @@
         },
         {
           "username": "elejke",
-          "from": "2026-12-24T00:58:34.104970+00:00",
-          "to": "2026-12-25T00:55:59.007555+00:00",
+          "from": "2026-12-25T00:55:59.007555+00:00",
+          "to": "2026-12-26T00:42:49.216654+00:00",
           "partial": false,
           "status": "ok",
           "values": {
@@ -1106,8 +1106,8 @@
         },
         {
           "username": "Relca",
-          "from": "2026-12-24T00:58:34.693183+00:00",
-          "to": "2026-12-25T00:55:59.761596+00:00",
+          "from": "2026-12-25T00:55:59.761596+00:00",
+          "to": "2026-12-26T00:42:49.357891+00:00",
           "partial": false,
           "status": "ok",
           "values": {
@@ -1126,8 +1126,8 @@
         },
         {
           "username": "D1VAn",
-          "from": "2026-12-24T00:58:34.738207+00:00",
-          "to": "2026-12-25T00:55:59.519058+00:00",
+          "from": "2026-12-25T00:55:59.519058+00:00",
+          "to": "2026-12-26T00:42:49.412919+00:00",
           "partial": false,
           "status": "ok",
           "values": {
@@ -1144,8 +1144,8 @@
         },
         {
           "username": "onepunch",
-          "from": "2026-12-24T00:58:34.916480+00:00",
-          "to": "2026-12-25T00:55:59.632526+00:00",
+          "from": "2026-12-25T00:55:59.632526+00:00",
+          "to": "2026-12-26T00:42:49.409253+00:00",
           "partial": false,
           "status": "no_baseline",
           "values": {},
@@ -1153,8 +1153,8 @@
         },
         {
           "username": "HawkHunter9892",
-          "from": "2026-12-24T00:58:35.200255+00:00",
-          "to": "2026-12-25T00:55:59.978772+00:00",
+          "from": "2026-12-25T00:55:59.978772+00:00",
+          "to": "2026-12-26T00:42:49.590906+00:00",
           "partial": false,
           "status": "no_baseline",
           "values": {},
@@ -1162,14 +1162,14 @@
         },
         {
           "username": "keanuwind",
-          "from": "2026-12-24T00:58:35.175489+00:00",
-          "to": "2026-12-25T00:56:00.213443+00:00",
+          "from": "2026-12-25T00:56:00.213443+00:00",
+          "to": "2026-12-26T00:42:49.600673+00:00",
           "partial": false,
           "status": "ok",
           "values": {
             "jumpingJacks": 0,
             "legLifts": 0,
-            "lunges": 18,
+            "lunges": 0,
             "pushUps": 0,
             "sitUps": 0,
             "squats": 0,
@@ -1179,8 +1179,8 @@
         },
         {
           "username": "millennial falcon",
-          "from": "2026-12-24T00:58:35.560747+00:00",
-          "to": "2026-12-25T00:56:00.190362+00:00",
+          "from": "2026-12-25T00:56:00.190362+00:00",
+          "to": "2026-12-26T00:42:49.602378+00:00",
           "partial": false,
           "status": "ok",
           "values": {
@@ -1196,8 +1196,8 @@
         },
         {
           "username": "dimqa",
-          "from": "2026-12-24T00:58:35.592769+00:00",
-          "to": "2026-12-25T00:56:00.460638+00:00",
+          "from": "2026-12-25T00:56:00.460638+00:00",
+          "to": "2026-12-26T00:42:49.796246+00:00",
           "partial": false,
           "status": "ok",
           "values": {
@@ -1211,35 +1211,35 @@
       "id": "week",
       "label": "7 дней",
       "available": true,
-      "from": "2026-12-17T23:58:53.806246+00:00",
-      "to": "2026-12-25T00:56:00.460859+00:00",
+      "from": "2026-12-18T23:57:57.745208+00:00",
+      "to": "2026-12-26T00:42:49.796748+00:00",
       "partial": false,
       "description": "Разница между ежедневными снимками. Время границ может немного сдвигаться.",
       "rows": [
         {
           "username": "seregqa",
-          "from": "2026-12-17T23:58:52.215685+00:00",
-          "to": "2026-12-25T00:55:58.581479+00:00",
+          "from": "2026-12-18T23:57:56.272781+00:00",
+          "to": "2026-12-26T00:42:49.000325+00:00",
           "partial": false,
           "status": "ok",
           "values": {
             "highKnees": 0,
             "highPlank": 0,
-            "jumpingJacks": 332,
+            "jumpingJacks": 762,
             "labShadowBoxing": 0,
-            "legLifts": 1124,
-            "lunges": 399,
-            "pushUps": 967,
+            "legLifts": 1498,
+            "lunges": 501,
+            "pushUps": 1222,
             "sitUps": 0,
-            "squats": 703,
+            "squats": 930,
             "tutorial": 0
           },
           "anomalies": []
         },
         {
           "username": "Alexdander",
-          "from": "2026-12-17T23:58:52.215354+00:00",
-          "to": "2026-12-25T00:55:58.572575+00:00",
+          "from": "2026-12-18T23:57:56.267594+00:00",
+          "to": "2026-12-26T00:42:49.001960+00:00",
           "partial": false,
           "status": "ok",
           "values": {
@@ -1248,7 +1248,7 @@
             "jumpingJacks": 0,
             "legLifts": 81,
             "lunges": 0,
-            "pushUps": 59,
+            "pushUps": 110,
             "sitUps": 0,
             "squats": 112,
             "tutorial": 0
@@ -1257,27 +1257,27 @@
         },
         {
           "username": "ARRRTTT",
-          "from": "2026-12-17T23:58:52.216255+00:00",
-          "to": "2026-12-25T00:55:58.575025+00:00",
+          "from": "2026-12-18T23:57:56.263905+00:00",
+          "to": "2026-12-26T00:42:49.001702+00:00",
           "partial": false,
           "status": "ok",
           "values": {
             "highPlank": 0,
-            "jumpingJacks": 160,
+            "jumpingJacks": 78,
             "labShadowBoxing": 0,
             "legLifts": 0,
-            "lunges": 62,
-            "pushUps": 326,
-            "sitUps": 135,
-            "squats": 291,
+            "lunges": 0,
+            "pushUps": 247,
+            "sitUps": 70,
+            "squats": 178,
             "tutorial": 0
           },
           "anomalies": []
         },
         {
           "username": "Mishqa",
-          "from": "2026-12-17T23:58:52.702414+00:00",
-          "to": "2026-12-25T00:55:58.974511+00:00",
+          "from": "2026-12-18T23:57:56.714987+00:00",
+          "to": "2026-12-26T00:42:49.226892+00:00",
           "partial": false,
           "status": "ok",
           "values": {
@@ -1295,8 +1295,8 @@
         },
         {
           "username": "Sasaii",
-          "from": "2026-12-17T23:58:52.695228+00:00",
-          "to": "2026-12-25T00:55:58.985374+00:00",
+          "from": "2026-12-18T23:57:56.561946+00:00",
+          "to": "2026-12-26T00:42:49.192084+00:00",
           "partial": false,
           "status": "ok",
           "values": {
@@ -1316,8 +1316,8 @@
         },
         {
           "username": "elejke",
-          "from": "2026-12-17T23:58:52.811334+00:00",
-          "to": "2026-12-25T00:55:59.007555+00:00",
+          "from": "2026-12-18T23:57:56.590902+00:00",
+          "to": "2026-12-26T00:42:49.216654+00:00",
           "partial": false,
           "status": "ok",
           "values": {
@@ -1333,8 +1333,8 @@
         },
         {
           "username": "Relca",
-          "from": "2026-12-17T23:58:53.117832+00:00",
-          "to": "2026-12-25T00:55:59.761596+00:00",
+          "from": "2026-12-18T23:57:56.886564+00:00",
+          "to": "2026-12-26T00:42:49.357891+00:00",
           "partial": false,
           "status": "ok",
           "values": {
@@ -1353,8 +1353,8 @@
         },
         {
           "username": "D1VAn",
-          "from": "2026-12-17T23:58:53.320792+00:00",
-          "to": "2026-12-25T00:55:59.519058+00:00",
+          "from": "2026-12-18T23:57:57.064656+00:00",
+          "to": "2026-12-26T00:42:49.412919+00:00",
           "partial": false,
           "status": "ok",
           "values": {
@@ -1371,8 +1371,8 @@
         },
         {
           "username": "onepunch",
-          "from": "2026-12-17T23:58:53.136562+00:00",
-          "to": "2026-12-25T00:55:59.632526+00:00",
+          "from": "2026-12-18T23:57:56.993284+00:00",
+          "to": "2026-12-26T00:42:49.409253+00:00",
           "partial": false,
           "status": "no_baseline",
           "values": {},
@@ -1380,8 +1380,8 @@
         },
         {
           "username": "HawkHunter9892",
-          "from": "2026-12-17T23:58:53.623843+00:00",
-          "to": "2026-12-25T00:55:59.978772+00:00",
+          "from": "2026-12-18T23:57:57.409661+00:00",
+          "to": "2026-12-26T00:42:49.590906+00:00",
           "partial": false,
           "status": "no_baseline",
           "values": {},
@@ -1389,8 +1389,8 @@
         },
         {
           "username": "keanuwind",
-          "from": "2026-12-17T23:58:53.430744+00:00",
-          "to": "2026-12-25T00:56:00.213443+00:00",
+          "from": "2026-12-18T23:57:57.301805+00:00",
+          "to": "2026-12-26T00:42:49.600673+00:00",
           "partial": false,
           "status": "ok",
           "values": {
@@ -1406,8 +1406,8 @@
         },
         {
           "username": "millennial falcon",
-          "from": "2026-12-17T23:58:53.805915+00:00",
-          "to": "2026-12-25T00:56:00.190362+00:00",
+          "from": "2026-12-18T23:57:57.498377+00:00",
+          "to": "2026-12-26T00:42:49.602378+00:00",
           "partial": false,
           "status": "ok",
           "values": {
@@ -1423,8 +1423,8 @@
         },
         {
           "username": "dimqa",
-          "from": "2026-12-17T23:58:53.712752+00:00",
-          "to": "2026-12-25T00:56:00.460638+00:00",
+          "from": "2026-12-18T23:57:57.744901+00:00",
+          "to": "2026-12-26T00:42:49.796246+00:00",
           "partial": false,
           "status": "ok",
           "values": {
@@ -1438,35 +1438,35 @@
       "id": "month",
       "label": "30 дней",
       "available": true,
-      "from": "2026-11-25T10:53:08.468495+00:00",
-      "to": "2026-12-25T00:56:00.460859+00:00",
+      "from": "2026-11-26T03:15:52.536946+00:00",
+      "to": "2026-12-26T00:42:49.796748+00:00",
       "partial": true,
       "description": "Неполный период: показана разница за фактический интервал.",
       "rows": [
         {
           "username": "seregqa",
-          "from": "2026-11-25T10:53:04.946819+00:00",
-          "to": "2026-12-25T00:55:58.581479+00:00",
+          "from": "2026-11-26T03:15:51.642330+00:00",
+          "to": "2026-12-26T00:42:49.000325+00:00",
           "partial": true,
           "status": "ok",
           "values": {
             "highKnees": 0,
             "highPlank": 0,
-            "jumpingJacks": 1424,
+            "jumpingJacks": 1854,
             "labShadowBoxing": 0,
-            "legLifts": 2870,
-            "lunges": 1296,
-            "pushUps": 2568,
+            "legLifts": 3244,
+            "lunges": 1398,
+            "pushUps": 2823,
             "sitUps": 0,
-            "squats": 1640,
+            "squats": 1867,
             "tutorial": 0
           },
           "anomalies": []
         },
         {
           "username": "Alexdander",
-          "from": "2026-11-25T10:53:04.951176+00:00",
-          "to": "2026-12-25T00:55:58.572575+00:00",
+          "from": "2026-11-26T03:15:51.646491+00:00",
+          "to": "2026-12-26T00:42:49.001960+00:00",
           "partial": true,
           "status": "ok",
           "values": {
@@ -1475,36 +1475,36 @@
             "jumpingJacks": 217,
             "legLifts": 313,
             "lunges": 362,
-            "pushUps": 411,
+            "pushUps": 415,
             "sitUps": 177,
-            "squats": 835,
+            "squats": 747,
             "tutorial": 0
           },
           "anomalies": []
         },
         {
           "username": "ARRRTTT",
-          "from": "2026-11-25T10:53:04.951798+00:00",
-          "to": "2026-12-25T00:55:58.575025+00:00",
+          "from": "2026-11-26T03:15:51.641795+00:00",
+          "to": "2026-12-26T00:42:49.001702+00:00",
           "partial": true,
           "status": "ok",
           "values": {
             "highPlank": 121,
-            "jumpingJacks": 2753,
+            "jumpingJacks": 2680,
             "labShadowBoxing": 0,
             "legLifts": 0,
-            "lunges": 1125,
-            "pushUps": 3835,
-            "sitUps": 1968,
-            "squats": 2860,
+            "lunges": 1076,
+            "pushUps": 3680,
+            "sitUps": 1940,
+            "squats": 2834,
             "tutorial": 0
           },
           "anomalies": []
         },
         {
           "username": "Mishqa",
-          "from": "2026-11-25T10:53:05.775283+00:00",
-          "to": "2026-12-25T00:55:58.974511+00:00",
+          "from": "2026-11-26T03:15:51.864858+00:00",
+          "to": "2026-12-26T00:42:49.226892+00:00",
           "partial": true,
           "status": "ok",
           "values": {
@@ -1512,18 +1512,18 @@
             "jumpingJacks": 194,
             "labShadowBoxing": 0,
             "legLifts": 0,
-            "lunges": 35,
+            "lunges": 0,
             "pushUps": 73,
             "sitUps": 39,
-            "squats": 88,
+            "squats": 33,
             "tutorial": 0
           },
           "anomalies": []
         },
         {
           "username": "Sasaii",
-          "from": "2026-11-25T10:53:05.569865+00:00",
-          "to": "2026-12-25T00:55:58.985374+00:00",
+          "from": "2026-11-26T03:15:51.877637+00:00",
+          "to": "2026-12-26T00:42:49.192084+00:00",
           "partial": true,
           "status": "ok",
           "values": {
@@ -1543,8 +1543,8 @@
         },
         {
           "username": "elejke",
-          "from": "2026-11-25T10:53:05.783605+00:00",
-          "to": "2026-12-25T00:55:59.007555+00:00",
+          "from": "2026-11-26T03:15:51.917017+00:00",
+          "to": "2026-12-26T00:42:49.216654+00:00",
           "partial": true,
           "status": "ok",
           "values": {
@@ -1560,8 +1560,8 @@
         },
         {
           "username": "Relca",
-          "from": "2026-11-25T10:53:06.663745+00:00",
-          "to": "2026-12-25T00:55:59.761596+00:00",
+          "from": "2026-11-26T03:15:52.147769+00:00",
+          "to": "2026-12-26T00:42:49.357891+00:00",
           "partial": true,
           "status": "ok",
           "values": {
@@ -1570,8 +1570,8 @@
             "jumpingJacks": 204,
             "kneePushUps": 32,
             "legLifts": 109,
-            "lunges": 316,
-            "pushUps": 168,
+            "lunges": 286,
+            "pushUps": 153,
             "sitUps": 209,
             "squats": 195,
             "tutorial": 0
@@ -1580,8 +1580,8 @@
         },
         {
           "username": "D1VAn",
-          "from": "2026-11-25T10:53:06.899912+00:00",
-          "to": "2026-12-25T00:55:59.519058+00:00",
+          "from": "2026-11-26T03:15:52.112901+00:00",
+          "to": "2026-12-26T00:42:49.412919+00:00",
           "partial": true,
           "status": "ok",
           "values": {
@@ -1598,8 +1598,8 @@
         },
         {
           "username": "onepunch",
-          "from": "2026-11-25T10:53:06.561993+00:00",
-          "to": "2026-12-25T00:55:59.632526+00:00",
+          "from": "2026-11-26T03:15:52.187032+00:00",
+          "to": "2026-12-26T00:42:49.409253+00:00",
           "partial": true,
           "status": "no_baseline",
           "values": {},
@@ -1607,8 +1607,8 @@
         },
         {
           "username": "HawkHunter9892",
-          "from": "2026-11-25T10:53:07.421284+00:00",
-          "to": "2026-12-25T00:55:59.978772+00:00",
+          "from": "2026-11-26T03:15:52.339654+00:00",
+          "to": "2026-12-26T00:42:49.590906+00:00",
           "partial": true,
           "status": "no_baseline",
           "values": {},
@@ -1616,8 +1616,8 @@
         },
         {
           "username": "keanuwind",
-          "from": "2026-11-25T10:53:07.704991+00:00",
-          "to": "2026-12-25T00:56:00.213443+00:00",
+          "from": "2026-11-26T03:15:52.478265+00:00",
+          "to": "2026-12-26T00:42:49.600673+00:00",
           "partial": true,
           "status": "ok",
           "values": {
@@ -1633,8 +1633,8 @@
         },
         {
           "username": "millennial falcon",
-          "from": "2026-11-25T10:53:07.791166+00:00",
-          "to": "2026-12-25T00:56:00.190362+00:00",
+          "from": "2026-11-26T03:15:52.409433+00:00",
+          "to": "2026-12-26T00:42:49.602378+00:00",
           "partial": true,
           "status": "ok",
           "values": {
@@ -1650,8 +1650,8 @@
         },
         {
           "username": "dimqa",
-          "from": "2026-11-25T10:53:08.468298+00:00",
-          "to": "2026-12-25T00:56:00.460638+00:00",
+          "from": "2026-11-26T03:15:52.536713+00:00",
+          "to": "2026-12-26T00:42:49.796246+00:00",
           "partial": true,
           "status": "ok",
           "values": {
@@ -9755,6 +9755,245 @@
           "partial": false
         }
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "from": "2026-12-25T00:56:00.460859+00:00",
+      "to": "2026-12-26T00:42:49.796748+00:00",
+      "partial": false,
+      "gap_days": 1,
+      "late_capture": false,
+      "rows": [
+        {
+          "username": "seregqa",
+          "status": "ok",
+          "values": {
+            "highKnees": 0,
+            "highPlank": 0,
+            "jumpingJacks": 430,
+            "labShadowBoxing": 0,
+            "legLifts": 374,
+            "lunges": 102,
+            "pushUps": 255,
+            "sitUps": 0,
+            "squats": 227,
+            "tutorial": 0
+          },
+          "anomalies": [],
+          "from": "2026-12-25T00:55:58.581479+00:00",
+          "to": "2026-12-26T00:42:49.000325+00:00",
+          "late_capture": false,
+          "partial": false
+        },
+        {
+          "username": "Alexdander",
+          "status": "ok",
+          "values": {
+            "highKnees": 0,
+            "highPlank": 0,
+            "jumpingJacks": 0,
+            "legLifts": 0,
+            "lunges": 0,
+            "pushUps": 51,
+            "sitUps": 0,
+            "squats": 0,
+            "tutorial": 0
+          },
+          "anomalies": [],
+          "from": "2026-12-25T00:55:58.572575+00:00",
+          "to": "2026-12-26T00:42:49.001960+00:00",
+          "late_capture": false,
+          "partial": false
+        },
+        {
+          "username": "ARRRTTT",
+          "status": "ok",
+          "values": {
+            "highPlank": 0,
+            "jumpingJacks": 0,
+            "labShadowBoxing": 0,
+            "legLifts": 0,
+            "lunges": 0,
+            "pushUps": 0,
+            "sitUps": 0,
+            "squats": 0,
+            "tutorial": 0
+          },
+          "anomalies": [],
+          "from": "2026-12-25T00:55:58.575025+00:00",
+          "to": "2026-12-26T00:42:49.001702+00:00",
+          "late_capture": false,
+          "partial": false
+        },
+        {
+          "username": "Mishqa",
+          "status": "ok",
+          "values": {
+            "highPlank": 0,
+            "jumpingJacks": 0,
+            "labShadowBoxing": 0,
+            "legLifts": 0,
+            "lunges": 0,
+            "pushUps": 0,
+            "sitUps": 0,
+            "squats": 0,
+            "tutorial": 0
+          },
+          "anomalies": [],
+          "from": "2026-12-25T00:55:58.974511+00:00",
+          "to": "2026-12-26T00:42:49.226892+00:00",
+          "late_capture": false,
+          "partial": false
+        },
+        {
+          "username": "Sasaii",
+          "status": "ok",
+          "values": {
+            "highKnees": 0,
+            "highPlank": 0,
+            "jumpingJacks": 0,
+            "kneePushUps": 0,
+            "labShadowBoxing": 0,
+            "legLifts": 0,
+            "lunges": 0,
+            "pushUps": 0,
+            "sitUps": 0,
+            "squats": 0,
+            "tutorial": 0
+          },
+          "anomalies": [],
+          "from": "2026-12-25T00:55:58.985374+00:00",
+          "to": "2026-12-26T00:42:49.192084+00:00",
+          "late_capture": false,
+          "partial": false
+        },
+        {
+          "username": "elejke",
+          "status": "ok",
+          "values": {
+            "highKnees": 0,
+            "highPlank": 0,
+            "jumpingJacks": 0,
+            "lunges": 0,
+            "pushUps": 0,
+            "sitUps": 0,
+            "squats": 0
+          },
+          "anomalies": [],
+          "from": "2026-12-25T00:55:59.007555+00:00",
+          "to": "2026-12-26T00:42:49.216654+00:00",
+          "late_capture": false,
+          "partial": false
+        },
+        {
+          "username": "Relca",
+          "status": "ok",
+          "values": {
+            "highKnees": 0,
+            "highPlank": 0,
+            "jumpingJacks": 0,
+            "kneePushUps": 0,
+            "legLifts": 0,
+            "lunges": 0,
+            "pushUps": 0,
+            "sitUps": 0,
+            "squats": 0,
+            "tutorial": 0
+          },
+          "anomalies": [],
+          "from": "2026-12-25T00:55:59.761596+00:00",
+          "to": "2026-12-26T00:42:49.357891+00:00",
+          "late_capture": false,
+          "partial": false
+        },
+        {
+          "username": "D1VAn",
+          "status": "ok",
+          "values": {
+            "highPlank": 0,
+            "jumpingJacks": 0,
+            "kneePushUps": 0,
+            "legLifts": 0,
+            "lunges": 0,
+            "pushUps": 0,
+            "sitUps": 0,
+            "squats": 0
+          },
+          "anomalies": [],
+          "from": "2026-12-25T00:55:59.519058+00:00",
+          "to": "2026-12-26T00:42:49.412919+00:00",
+          "late_capture": false,
+          "partial": false
+        },
+        {
+          "username": "onepunch",
+          "status": "missing",
+          "values": {},
+          "anomalies": [],
+          "from": "2026-12-25T00:55:59.632526+00:00",
+          "to": "2026-12-26T00:42:49.409253+00:00",
+          "late_capture": false,
+          "partial": false
+        },
+        {
+          "username": "HawkHunter9892",
+          "status": "missing",
+          "values": {},
+          "anomalies": [],
+          "from": "2026-12-25T00:55:59.978772+00:00",
+          "to": "2026-12-26T00:42:49.590906+00:00",
+          "late_capture": false,
+          "partial": false
+        },
+        {
+          "username": "keanuwind",
+          "status": "ok",
+          "values": {
+            "jumpingJacks": 0,
+            "legLifts": 0,
+            "lunges": 0,
+            "pushUps": 0,
+            "sitUps": 0,
+            "squats": 0,
+            "tutorial": 0
+          },
+          "anomalies": [],
+          "from": "2026-12-25T00:56:00.213443+00:00",
+          "to": "2026-12-26T00:42:49.600673+00:00",
+          "late_capture": false,
+          "partial": false
+        },
+        {
+          "username": "millennial falcon",
+          "status": "ok",
+          "values": {
+            "highPlank": 0,
+            "jumpingJacks": 0,
+            "lunges": 0,
+            "pushUps": 0,
+            "sitUps": 0,
+            "squats": 0,
+            "tutorial": 0
+          },
+          "anomalies": [],
+          "from": "2026-12-25T00:56:00.190362+00:00",
+          "to": "2026-12-26T00:42:49.602378+00:00",
+          "late_capture": false,
+          "partial": false
+        },
+        {
+          "username": "dimqa",
+          "status": "ok",
+          "values": {
+            "tutorial": 0
+          },
+          "anomalies": [],
+          "from": "2026-12-25T00:56:00.460638+00:00",
+          "to": "2026-12-26T00:42:49.796246+00:00",
+          "late_capture": false,
+          "partial": false
+        }
+      ]
     }
   ],
   "source": {
@@ -9768,18 +10007,18 @@
       "values": {
         "highKnees": 14,
         "highPlank": 385,
-        "jumpingJacks": 4194,
+        "jumpingJacks": 4624,
         "labShadowBoxing": 186,
-        "legLifts": 5783,
-        "lunges": 2996,
-        "pushUps": 5302,
+        "legLifts": 6157,
+        "lunges": 3098,
+        "pushUps": 5557,
         "sitUps": 255,
-        "squats": 4666,
+        "squats": 4893,
         "tutorial": 2
       },
-      "captured_at": "2026-12-25T00:55:58.581479+00:00",
+      "captured_at": "2026-12-26T00:42:49.000325+00:00",
       "kind": "daily",
-      "boundary_date": "2026-12-25",
+      "boundary_date": "2026-12-26",
       "late_capture": false,
       "profile_id": "8723d63b-f0db-4fe2-9871-dce66eea4d65"
     },
@@ -9792,14 +10031,14 @@
         "jumpingJacks": 3481,
         "legLifts": 944,
         "lunges": 2259,
-        "pushUps": 3303,
+        "pushUps": 3354,
         "sitUps": 1166,
         "squats": 4020,
         "tutorial": 2
       },
-      "captured_at": "2026-12-25T00:55:58.572575+00:00",
+      "captured_at": "2026-12-26T00:42:49.001960+00:00",
       "kind": "daily",
-      "boundary_date": "2026-12-25",
+      "boundary_date": "2026-12-26",
       "late_capture": false,
       "profile_id": "1160b207-8005-413a-81cc-6fa314d54314"
     },
@@ -9817,9 +10056,9 @@
         "squats": 5717,
         "tutorial": 2
       },
-      "captured_at": "2026-12-25T00:55:58.575025+00:00",
+      "captured_at": "2026-12-26T00:42:49.001702+00:00",
       "kind": "daily",
-      "boundary_date": "2026-12-25",
+      "boundary_date": "2026-12-26",
       "late_capture": false,
       "profile_id": "5e224644-7ced-44d2-bb67-cf345b038097"
     },
@@ -9837,9 +10076,9 @@
         "squats": 2232,
         "tutorial": 2
       },
-      "captured_at": "2026-12-25T00:55:58.974511+00:00",
+      "captured_at": "2026-12-26T00:42:49.226892+00:00",
       "kind": "daily",
-      "boundary_date": "2026-12-25",
+      "boundary_date": "2026-12-26",
       "late_capture": false,
       "profile_id": "36091cd7-310f-43f6-b90a-d1c7de7ec603"
     },
@@ -9859,9 +10098,9 @@
         "squats": 1738,
         "tutorial": 2
       },
-      "captured_at": "2026-12-25T00:55:58.985374+00:00",
+      "captured_at": "2026-12-26T00:42:49.192084+00:00",
       "kind": "daily",
-      "boundary_date": "2026-12-25",
+      "boundary_date": "2026-12-26",
       "late_capture": false,
       "profile_id": "b0c5c63e-046d-4a7c-b4b0-d93dde4440d0"
     },
@@ -9877,9 +10116,9 @@
         "sitUps": 837,
         "squats": 1395
       },
-      "captured_at": "2026-12-25T00:55:59.007555+00:00",
+      "captured_at": "2026-12-26T00:42:49.216654+00:00",
       "kind": "daily",
-      "boundary_date": "2026-12-25",
+      "boundary_date": "2026-12-26",
       "late_capture": false,
       "profile_id": "a83644b3-881d-4416-a6bb-9470e39a2d3a"
     },
@@ -9898,9 +10137,9 @@
         "squats": 2136,
         "tutorial": 2
       },
-      "captured_at": "2026-12-25T00:55:59.761596+00:00",
+      "captured_at": "2026-12-26T00:42:49.357891+00:00",
       "kind": "daily",
-      "boundary_date": "2026-12-25",
+      "boundary_date": "2026-12-26",
       "late_capture": false,
       "profile_id": "4a686c32-0b5b-4ae0-9d62-6989889e641f"
     },
@@ -9917,9 +10156,9 @@
         "sitUps": 636,
         "squats": 819
       },
-      "captured_at": "2026-12-25T00:55:59.519058+00:00",
+      "captured_at": "2026-12-26T00:42:49.412919+00:00",
       "kind": "daily",
-      "boundary_date": "2026-12-25",
+      "boundary_date": "2026-12-26",
       "late_capture": false,
       "profile_id": "5a985d52-ea39-4627-ab25-f31560212ab5"
     },
@@ -9927,9 +10166,9 @@
       "username": "onepunch",
       "status": "missing",
       "values": {},
-      "captured_at": "2026-12-25T00:55:59.632526+00:00",
+      "captured_at": "2026-12-26T00:42:49.409253+00:00",
       "kind": "daily",
-      "boundary_date": "2026-12-25",
+      "boundary_date": "2026-12-26",
       "late_capture": false,
       "profile_id": null
     },
@@ -9937,9 +10176,9 @@
       "username": "HawkHunter9892",
       "status": "missing",
       "values": {},
-      "captured_at": "2026-12-25T00:55:59.978772+00:00",
+      "captured_at": "2026-12-26T00:42:49.590906+00:00",
       "kind": "daily",
-      "boundary_date": "2026-12-25",
+      "boundary_date": "2026-12-26",
       "late_capture": false,
       "profile_id": null
     },
@@ -9955,9 +10194,9 @@
         "squats": 188,
         "tutorial": 2
       },
-      "captured_at": "2026-12-25T00:56:00.213443+00:00",
+      "captured_at": "2026-12-26T00:42:49.600673+00:00",
       "kind": "daily",
-      "boundary_date": "2026-12-25",
+      "boundary_date": "2026-12-26",
       "late_capture": false,
       "profile_id": "8d2e2893-508f-4a50-bdf4-21a482123ec1"
     },
@@ -9973,9 +10212,9 @@
         "squats": 111,
         "tutorial": 2
       },
-      "captured_at": "2026-12-25T00:56:00.190362+00:00",
+      "captured_at": "2026-12-26T00:42:49.602378+00:00",
       "kind": "daily",
-      "boundary_date": "2026-12-25",
+      "boundary_date": "2026-12-26",
       "late_capture": false,
       "profile_id": "9634f556-24b9-4d5e-b1a3-733c7b23f792"
     },
@@ -9985,9 +10224,9 @@
       "values": {
         "tutorial": 1
       },
-      "captured_at": "2026-12-25T00:56:00.460638+00:00",
+      "captured_at": "2026-12-26T00:42:49.796246+00:00",
       "kind": "daily",
-      "boundary_date": "2026-12-25",
+      "boundary_date": "2026-12-26",
       "late_capture": false,
       "profile_id": "65a64c63-f9a1-4f41-994c-788ac1b40c87"
     }
